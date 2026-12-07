@@ -1,0 +1,115 @@
+/* SkyKey Direct — Sky-Blue Dominant Design System & Bootstrap 5 Overrides */
+
+:root {
+  --sky-50: #f0f9ff;
+  --sky-100: #e0f2fe;
+  --sky-200: #bae6fd;
+  --sky-300: #7dd3fc;
+  --sky-400: #38bdf8;
+  --sky-500: #0ea5e9;
+  --sky-600: #0284c7;
+  --sky-700: #0369a1;
+  --sky-900: #0c4a6e;
+
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-400: #94a3b8;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-900: #0f172a;
+
+  --emerald-50: #ecfdf5;
+  --emerald-500: #10b981;
+  --emerald-700: #047857;
+
+  --amber-50: #fffbeb;
+  --amber-600: #d97706;
+
+  --rose-50: #fff1f2;
+  --rose-600: #e11d48;
+
+  /* Bootstrap variable overrides */
+  --bs-primary: #0ea5e9;
+  --bs-primary-rgb: 14, 165, 233;
+  --bs-link-color: #0284c7;
+  --bs-link-hover-color: #0369a1;
+  --bs-body-bg: #f4faff;
+  --bs-body-color: #0f172a;
+  --bs-body-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --shadow-sky-sm: 0 4px 14px rgba(14, 165, 233, 0.08);
+  --shadow-sky-md: 0 12px 32px rgba(14, 165, 233, 0.12);
+  --shadow-sky-lg: 0 24px 48px rgba(2, 132, 199, 0.16);
+  --radius-card: 18px;
+  --radius-pill: 9999px;
+}
+
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--slate-900);
+  font-family: var(--bs-body-font-family);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.btn-sky {
+  background: linear-gradient(135deg, var(--sky-500) 0%, var(--sky-600) 100%);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 0.65rem 1.35rem;
+  box-shadow: 0 6px 18px rgba(14, 165, 233, 0.28);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.btn-sky:hover, .btn-sky:focus {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(14, 165, 233, 0.36);
+  filter: brightness(1.04);
+}
+
+.btn-sky-outline {
+  background: #ffffff;
+  color: var(--sky-600);
+  border: 1.5px solid var(--sky-200);
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 0.6rem 1.25rem;
+  transition: all 0.18s ease;
+}
+
+.btn-sky-outline:hover {
+  background: var(--sky-50);
+  border-color: var(--sky-400);
+  color: var(--sky-700);
+}
+
+.bg-sky-soft {
+  background-color: var(--sky-50);
+}
+
+.bg-sky-badge {
+  background-color: var(--sky-100);
+  color: var(--sky-700);
+}
+
+.text-sky-primary {
+  color: var(--sky-600) !important;
+}
+
+.border-sky-soft {
+  border-color: var(--sky-200) !important;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--sky-400);
+  box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15);
+}
